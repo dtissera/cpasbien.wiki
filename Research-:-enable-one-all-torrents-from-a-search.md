@@ -5,6 +5,9 @@ Enable one/all torrents from a search
 POST   /enable
 ```
 
+**Params**: `x-www-form-urlencoded`
+- `id`: search id
+- `order` (optional): index number of the torrent to enable. If not specified, all torrents will be enabled.
 **Response**
 ```
 {
