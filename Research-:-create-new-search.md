@@ -5,6 +5,9 @@ Create a search
 POST   /create
 ```
 
+**Params**: `x-www-form-urlencoded`
+- `title`: search words
+
 **Response**
 ```
 {
