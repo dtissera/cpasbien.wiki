@@ -5,6 +5,9 @@ Download all torrents with state enabled from a search
 POST   /download
 ```
 
+**Params**: `x-www-form-urlencoded`
+- `id`: search id
+
 **Response**
 ```
 {
