@@ -3,6 +3,9 @@
 POST   /update
 ```
 
+**Params**: `x-www-form-urlencoded`
+- `id`: search id
+
 **Response**
 ```
 {
