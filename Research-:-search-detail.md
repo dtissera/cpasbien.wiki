@@ -1,4 +1,4 @@
-Get search detail
+> Get search detail
 
 **Request**
 ```
