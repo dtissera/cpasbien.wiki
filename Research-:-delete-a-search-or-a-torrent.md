@@ -8,14 +8,14 @@ DELETE /:id
 **Params**: `x-www-form-urlencoded`
 - `order` (optional): index number of the torrent to delete. If not specified, all torrents will be deleted.
 
-**Response if order missing**
+**Response** if order missing (Remove full search)
 ```
 {
   "id": "vGHpUPbeMM8Y1smo"
 }
 ```
 
-**Response if order specified**
+**Response** if order specified (remove one torrent)
 ```
 {
   "id": "a7UUXVMr20WzKi1A",
