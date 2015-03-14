@@ -5,6 +5,10 @@ Disable one/all torrents from a search
 POST   /disable
 ```
 
+**Params**: `x-www-form-urlencoded`
+- `id`: search id
+- `order` (optional): index number of the torrent to disable. If not specified, all torrents will be disabled.
+
 **Response**
 ```
 {
