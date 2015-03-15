@@ -20,6 +20,11 @@ chdir /volume1/dev/cpasbien/node
 exec /usr/bin/node /volume1/dev/cpasbien/node/server.js
 ```
 
+This implies that you create a **user** `nodeuser` with
+- group: user/http
+- access to download station
+- rights R/W on `download` and `dev` folder
+
 ## Start the service manually
 
 The best part about keeping it simple is that you are more likely to get it running. If there is an error in your script, it won't start and it won't tell you why. It will just say the service could not be found.
