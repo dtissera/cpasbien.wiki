@@ -1,4 +1,4 @@
-> You can install node server on a computer or in your NAS Synology.
+> You can host node server on a computer or in your NAS Synology.
 > If you want to launch node server at startup you can use an Upstart script.
 
 ## Create an Upstart script.
