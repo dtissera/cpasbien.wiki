@@ -13,7 +13,7 @@ You can be as simple or as comprehensive as you like. I started by using a very 
 stop on runlevel [06]
 
 # run the scripts as the 'http' user. Running as root (the default) is a bad idea.
-# setuid http
+setuid nodeuser
 
 # exec the process. Use fully formed path names so that there is no reliance on $PATH
 chdir /volume1/dev/cpasbien/node
